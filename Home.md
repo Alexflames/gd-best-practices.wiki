@@ -1,1 +1,1 @@
-Welcome to the cozystorm-wiki wiki!
+Добро пожаловать в Вики команды CozyStorm!
